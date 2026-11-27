@@ -1,6 +1,6 @@
 # Detecção de Fraudes em Cartões de Crédito
 
-![Capa — Detecção de Fraudes em Cartões de Crédito](./Imagem01.png)
+<img src="./Imagem01.png" alt="Capa — Detecção de Fraudes em Cartões de Crédito" height="60%">
 
 
 ## Sobre o projeto

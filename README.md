@@ -1,6 +1,6 @@
 # Detecção de Fraudes em Cartões de Crédito
 
-![Capa — Detecção de Fraudes em Cartões de Crédito](capa-fraudes.png)
+![Capa — Detecção de Fraudes em Cartões de Crédito](imagem01.png)
 
 ## Sobre o projeto
 
@@ -92,6 +92,8 @@ deteccao-fraudes-cartao/
 │
 ├── deteccao_fraudes.ipynb
 ├── README.md
+├── Imagem01.png
+├── requirements.txt
 └── .gitignore
 ```
 
